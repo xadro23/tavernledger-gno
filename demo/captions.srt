@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:08,000
+Real outputs, replayed for readability. Local gameplay is not live state.
+
+2
+00:00:08,000 --> 00:00:17,000
+Registration uses the calling realm address and persists patron state.
+
+3
+00:00:17,000 --> 00:00:27,000
+Welcome: 10 QC. Check-in: 15 QC. Correct riddle: 40 QC. Wrong: false.
+
+4
+00:00:27,000 --> 00:00:35,000
+This leaderboard is local VM state only. DemoPatron is not on testnet.
+
+5
+00:00:35,000 --> 00:00:45,000
+Five root tests pass; four original mirrored-package tests also pass.
+
+6
+00:00:45,000 --> 00:00:56,000
+Live response: empty leaderboard, three quests. No live gameplay claimed.
+
+7
+00:00:56,000 --> 00:01:04,000
+Reproduce with README and demo/capture.json. No submission is claimed.
